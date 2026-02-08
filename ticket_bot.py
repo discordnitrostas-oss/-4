@@ -11,7 +11,7 @@ intents.members = True
 bot = commands.Bot(command_prefix="!", intents=intents)
 
 # ===== НАСТРОЙКИ =====
-TOKEN = "MTQ2NjE5ODIwNjc1NjE2MzU5OA.GBSHdp.whitXAj5_cN87l2Sa0eIFlgA6DBPNYk7XCPq_8"
+TOKEN = "MTQ2NjE5ODIwNjc1NjE2MzU5OA.GCtCN4.DI32ziKUZAZINs3rEU1LcgcWe0ig3BAIgkaszM"
 SUPPORT_ROLE_ID = 1463893830305710304
 TICKET_CATEGORY_ID = 1463893894944260286
 LOG_CHANNEL_ID = 1463893983053746351
@@ -218,3 +218,4 @@ async def on_ready():
 
 
 bot.run(TOKEN)
+
